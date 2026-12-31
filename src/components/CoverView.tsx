@@ -60,19 +60,11 @@ export function CoverView({ onOpen }: CoverViewProps) {
           </svg>
         </div>
 
-        <p className="font-physics text-[11px] tracking-[0.22em] text-[#f5f0e6]/45 mb-3">
-          para você · sob as mesmas estrelas
-        </p>
-
-        <h1 className="font-letter text-[clamp(2.35rem,5.2vw,3.85rem)] font-medium leading-[1.12] tracking-[-0.01em] text-[#fbf6ec] text-balance drop-shadow-[0_2px_18px_rgba(0,0,0,0.45)]">
+        <h1 className="mt-2 font-letter text-[clamp(2.35rem,5.2vw,3.85rem)] font-medium leading-[1.12] tracking-[-0.01em] text-[#fbf6ec] text-balance drop-shadow-[0_2px_18px_rgba(0,0,0,0.45)]">
           Carta de Fim de Ano
         </h1>
 
-        <p className="mt-4 max-w-[38ch] font-letter italic text-[clamp(1.1rem,2vw,1.35rem)] text-[#f5f0e6]/70 leading-relaxed">
-          Um pequeno pedaço de céu, linha por linha, guardado para nós dois.
-        </p>
-
-        <div className="mt-9">
+        <div className="mt-8">
           <button
             type="button"
             onClick={onOpen}
